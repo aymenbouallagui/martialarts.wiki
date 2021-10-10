@@ -1,4 +1,4 @@
-# Welcome to the martialarts wiki!
+# martialarts !
 
 Martialarts is a django web application developped for an online wallpaper 
 
